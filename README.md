@@ -12,7 +12,7 @@
 
 - 📫 How to reach me **supreetvajjaramatti@gmail.com**
 
-- 📄 Know about my experiences https://drive.google.com/open?id=187OD27GWRtXbbW46yjQ7s3RaDeuNGg1v&usp=drive_fs
+- 📄 Know about my experiences file:///G:/My%20Drive/Supreet_Vajjaramatti_Resume.pdf
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
