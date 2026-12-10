@@ -12,7 +12,8 @@
 
 - 📫 How to reach me **supreetvajjaramatti@gmail.com**
 
-- 📄 Know about my experiences file:///G:/My%20Drive/Supreet_Vajjaramatti_Resume.pdf
+- 📄 Know about my experiences [file:///G:/My%20Drive/Supreet_Vajjaramatti_Resume.pdf
+](https://drive.google.com/open?id=19ASJrAAGhFD4lzWTUG_xPKxnRvAnTKkW&usp=drive_fs)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
