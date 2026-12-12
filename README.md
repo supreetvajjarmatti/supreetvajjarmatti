@@ -8,7 +8,7 @@
 
 - 📝 I regularly write articles on [supreetvajjaramatti.blogspot.com](supreetvajjaramatti.blogspot.com)
 
-- 💬 Ask me about **React**
+- 💬 Ask me about **AI/ML**
 
 - 📫 How to reach me **supreetvajjaramatti@gmail.com**
 
