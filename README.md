@@ -3,14 +3,14 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=supreetvajjarmatti&label=Profile%20views&color=0e75b6&style=flat" alt="supreetvajjarmatti" /> </p>
 
-- 🔭 I’m currently working on CyberGuard-AI
+- 🔭 I’m currently working on **Trustworthy-GenAI**
 - 👨‍💻 All of my projects are available at [https://supreet-vajjaramatti-portfolio.netlify.app/](https://supreet-vajjaramatti-portfolio.netlify.app/)
 
 - 📝 I regularly write articles on [supreetvajjaramatti.blogspot.com](supreetvajjaramatti.blogspot.com)
 
 - 💬 Ask me about **AI/ML And Data science**
 
-- 📫 How to reach me **supreetvajjaramatti@gmail.com**
+- 📫 How to reach me: **supreetvajjaramatti@gmail.com**
 
 - 📄 Know about my experiences [file:///G:/My%20Drive/Supreet_Vajjaramatti_Resume.pdf
 ](https://drive.google.com/open?id=19ASJrAAGhFD4lzWTUG_xPKxnRvAnTKkW&usp=drive_fs)
